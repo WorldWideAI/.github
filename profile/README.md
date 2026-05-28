@@ -1,23 +1,33 @@
-# WorldWide AI Consulting
+<p align="center">
+  <img src="assets/clarityops-logo.png" alt="ClarityOps" width="180" />
+</p>
 
-**Institutional intelligence infrastructure for capital decisions.**
+<h1 align="center">WorldWide AI Consulting</h1>
 
-We build the AI layer that sits between raw financial data and the decisions that move capital — diligence, underwriting, portfolio oversight, and revenue operations.
+<p align="center">
+  <strong>Institutional intelligence infrastructure for capital decisions.</strong><br/>
+  We build the AI layer between raw financial data and the decisions that move capital —<br/>
+  diligence, underwriting, portfolio oversight, and revenue operations.
+</p>
 
 ---
 
 ## What We Build
 
-### InsightForge — Financial & Diligence Intelligence
-AI-native platform for private equity, transaction advisory teams, and financial institutions. Turns document-heavy due diligence into structured, auditable intelligence.
+<img src="assets/insightforge-logo.png" alt="InsightForge" height="60" />
+
+**Financial & Diligence Intelligence** — AI-native platform for private equity, transaction advisory teams, and financial institutions. Turns document-heavy due diligence into structured, auditable intelligence.
 
 - **Attested Intelligence™** — every output carries a human attestation chain, not just an AI confidence score
 - Deterministic arithmetic with locked financial controls (no hallucinated numbers)
 - Full diligence coverage: TA DD, quality of earnings, credit underwriting, covenant monitoring, revenue diagnostics
 - Structured HITL review workflows with SOC2-compliant audit trails
 
-### InsightFlow — Survey & Analytics Intelligence
-Operational intelligence infrastructure for brand and market research teams. Purpose-built survey management, session analytics, and widget-based reporting.
+<br/>
+
+<img src="assets/insightflow-icon.png" alt="InsightFlow" height="60" />
+
+**Survey & Analytics Intelligence** — Operational intelligence infrastructure for brand and market research teams. Purpose-built survey management, session analytics, and widget-based reporting.
 
 ---
 
@@ -47,6 +57,4 @@ Operational intelligence infrastructure for brand and market research teams. Pur
 
 ## Contact
 
-**Website:** [clarityops.app](https://clarityops.app)  
-**Platform:** [insightforge.clarityops.app](https://insightforge.clarityops.app)  
-**Email:** grant@worldwideaiconsulting.com
+**Website:** [clarityops.app](https://clarityops.app) &nbsp;|&nbsp; **Platform:** [insightforge.clarityops.app](https://insightforge.clarityops.app) &nbsp;|&nbsp; **Email:** grant@worldwideaiconsulting.com
